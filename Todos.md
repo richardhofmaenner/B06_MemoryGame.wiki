@@ -35,3 +35,7 @@
 
 **Richard**
 * [ ] Klasse SettingsReader/Parser
+
+**Nikola**
+* [ ] Helpscreen -> Hilfetext wie man das spielt.
+* [ ] Design
