@@ -38,6 +38,7 @@
 **Richard**
 * [ ] Game-Logik
 * [ ] Counter (Anzahl Versuche)
+
 **Nikola**
 * [ ] Helpscreen -> Hilfetext wie man das spielt.
 * [ ] Design
