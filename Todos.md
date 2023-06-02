@@ -37,6 +37,7 @@
 
 **Richard**
 * [ ] Game-Logik
+
 **Nikola**
 * [ ] Helpscreen -> Hilfetext wie man das spielt.
 * [ ] Design
