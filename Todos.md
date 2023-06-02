@@ -29,13 +29,14 @@
 ## Bis Freitag 5. Mai:
 
 **Mathias**
-* [ ] GameScreen Frame
+* [X] GameScreen Frame
 * [ ] Counter
-* [ ] Grid (ohne Bilder)
+* [X] Grid (ohne Bilder)
+* [ ] Präsentation
+* [ ] Dokumentation
 
 **Richard**
-* [ ] Klasse SettingsReader/Parser
-
+* [ ] Game-Logik
 **Nikola**
 * [ ] Helpscreen -> Hilfetext wie man das spielt.
 * [ ] Design
