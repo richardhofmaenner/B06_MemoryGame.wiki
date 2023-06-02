@@ -30,14 +30,14 @@
 
 **Mathias**
 * [X] GameScreen Frame
-* [ ] Counter
+* [ ] Counter (Versuche)
 * [X] Grid (ohne Bilder)
 * [ ] Präsentation
 * [ ] Dokumentation
 
 **Richard**
 * [ ] Game-Logik
-
+* [ ] Counter (Anzahl Versuche)
 **Nikola**
 * [ ] Helpscreen -> Hilfetext wie man das spielt.
 * [ ] Design
