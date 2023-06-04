@@ -1,8 +1,9 @@
 ## GameScreen
 
 * Memory Feld
-* Counter für anzahl aufgedeckte Pärchen
+* Counter für anzahl aufgedeckte Pärchen (für Multiplayer)
 * Quit --> (Zurück auf Startscreen oder Programm beenden?) --> Evtl. Popup mit Auswahl Beenden oder zurück zu StartScreen
+
 **Gamefunktionen**
   * Spielfunktion für einen Spieler programmieren
   * Wenn alle Päärchen aufgedeckt sind --> Winner-Screen anzeigen
@@ -17,27 +18,18 @@
 * Hilfe-Text
 * Back-Button --> Zurück auf Start-Screen
 
-## Programmierung
-
-* Klasse für auslesen der Settings.json erstellen
-  * settings.readSetting("countOfPairs", 5)
-
-## Nonplusulta-Feature:
-
-* Github Actions--> Bei neuer Release eine EXE-Datei erstellt
-
-## Bis Freitag 5. Mai:
+## Bis ???:
 
 **Mathias**
 * [X] GameScreen Frame
-* [ ] Counter (Versuche)
+* [x] Counter (Versuche)
 * [X] Grid (ohne Bilder)
 * [ ] Präsentation
 * [ ] Dokumentation
 
 **Richard**
-* [ ] Game-Logik
-* [ ] Counter (Anzahl Versuche)
+* [x] Game-Logik
+* [x] Counter (Anzahl Versuche)
 
 **Nikola**
 * [ ] Helpscreen -> Hilfetext wie man das spielt.
