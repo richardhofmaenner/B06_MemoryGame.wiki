@@ -26,11 +26,16 @@
 * [X] Grid (ohne Bilder)
 * [ ] Präsentation
 * [ ] Dokumentation
+* [ ] Zeitdauer für das Spiel und auf WinnerScreen anzeigen
 
 **Richard**
 * [x] Game-Logik
 * [x] Counter (Anzahl Versuche)
+* [ ] Code Dokumentation
+* [ ] evtl. Scoreboard
 
 **Nikola**
 * [ ] Helpscreen -> Hilfetext wie man das spielt.
-* [ ] Design
+* [ ] Styling
+* [ ] Quit Popup (Spiel beennden oder auf StartScreen zurück)
+* [ ] Window zentrieren
