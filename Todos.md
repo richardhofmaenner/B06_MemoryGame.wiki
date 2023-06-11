@@ -33,10 +33,10 @@
 * [x] Counter (Anzahl Versuche)
 * [x] Code Dokumentation
 * [ ] evtl. Scoreboard
-* [ ] Code Review
+* [x] Code Review
 
 **Nikola**
 * [x] Helpscreen -> Hilfetext wie man das spielt.
-* [ ] Styling
-* [ ] Quit Popup (Spiel beennden oder auf StartScreen zurück)
+* [x] Styling
+* [x] Quit Popup (Spiel beennden oder auf StartScreen zurück)
 * [x] Window zentrieren
